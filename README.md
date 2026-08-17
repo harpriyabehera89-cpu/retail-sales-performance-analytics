@@ -192,9 +192,9 @@ Use discounts strategically and establish appropriate discount limits to balance
 
 ---
 
-## 👩‍💻 Author
+👩‍💻 Author
 
-**Harpriya Behera**
+Harpriya Behera
 
 MBA – Finance & Business Analytics
 
