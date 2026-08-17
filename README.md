@@ -190,8 +190,8 @@ Use discounts strategically and establish appropriate discount limits to balance
 📈 SampleSuperstore.xlsx
 📄 README.md
 
----
-
-## 👩‍💻 Author
+## 👩‍💻 **Author**
 
 **Harpriya Behera**
+
+MBA – Finance & Business Analytics
