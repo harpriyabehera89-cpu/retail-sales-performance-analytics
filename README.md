@@ -29,8 +29,8 @@ The dataset was prepared and analyzed using SQL, while Power BI was used to deve
 ## 🛠️ Tools & Technologies
 
 - SQL (SQLiteOnline)
-- Microsoft Excel
 - Microsoft Power BI
+- Microsoft Excel
 - Microsoft Word
 - GitHub
 - Data Analysis
@@ -124,23 +124,23 @@ The dashboard helps compare sales and profitability across business dimensions, 
 
 ### Overall Business Performance
 
-- **Total Sales:** 2,297,200.86
-- **Total Profit:** 286,397.02
-- **Total Quantity Sold:** 37,873 units
+- **Total Sales:** 2.30M
+- **Total Profit:** 286.40K
+- **Total Quantity Sold:** 38K units
 
 ### Category Performance
 
-- **Technology** generated the highest sales at **836,154.03**.
-- Technology also generated the highest profit at **145,454.95**.
-- **Furniture** generated strong sales of **741,999.80** but comparatively lower profit of **18,451.27**.
-- **Office Supplies** generated **122,490.80** in profit.
+- **Technology** generated the highest sales at **836.15K**.
+- Technology also generated the highest profit at **145.45K**.
+- **Furniture** generated strong sales but comparatively lower profit.
+- **Office Supplies** generated **122.49K** in profit.
 
 ### Regional Performance
 
-- **West** recorded the highest sales at **725,457.82**.
-- West also recorded the highest profit at **108,418.45**.
-- **South** recorded the lowest sales at **391,721.91**.
-- **Central** recorded the lowest profit at **39,706.36**.
+- **West** recorded the highest sales at **725.46K**.
+- West also recorded the highest profit at **108.42K**.
+- **South** recorded the lowest sales at **391.72K**.
+- **Central** recorded the lowest profit at **39.71K**.
 
 ### Product Performance
 
@@ -190,6 +190,8 @@ Use discounts strategically and establish appropriate discount limits to balance
 📈 SampleSuperstore.xlsx
 📄 README.md
 
-👩‍💻 Author
+---
 
-Harpriya Behera
+## 👩‍💻 Author
+
+**Harpriya Behera**
