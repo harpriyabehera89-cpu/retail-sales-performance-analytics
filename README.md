@@ -198,4 +198,3 @@ Use discounts strategically and establish appropriate discount limits to balance
 
 MBA – Finance & Business Analytics
 
-
