@@ -190,3 +190,6 @@ Use discounts strategically and establish appropriate discount limits to balance
 📈 SampleSuperstore.xlsx
 📄 README.md
 
+👩‍💻 Author
+
+Harpriya Behera
