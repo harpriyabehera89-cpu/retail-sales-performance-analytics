@@ -1,7 +1,7 @@
 # 📊 Retail Sales Performance Analytics | SQL, Power BI & Excel
 
 <p align="center">
-  <img src="Hero%20Banner.png" alt="Retail Sales Performance Analytics Banner" width="100%">
+  <img src="HERO%20IMAGE.png" alt="Retail Sales Performance Analytics Banner" width="100%">
 </p>
 
 ## 📌 Project Overview
